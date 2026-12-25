@@ -1,0 +1,6 @@
+opencv-python-headless>=4.10
+numpy
+# só para a página (servidor.py)
+fastapi
+uvicorn
+python-multipart
